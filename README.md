@@ -1,6 +1,6 @@
 # Hi, I'm Jojo !
 Recent grad with hands-on experience in SQL, Python, and Tableau.
-Building data projects and seeking BI/analytics opportunities.
+Seeking opportunities!
 <!--
 **ting360/ting360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
